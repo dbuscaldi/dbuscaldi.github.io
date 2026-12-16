@@ -14,3 +14,7 @@ I also practice skiing, though not at competitive level (although I was ranked 3
 ## Music
 
 I have played cello at amateur level since I was 12. I play Bach especially, but sometimes I try Dvořák, adaptations of Carlos Gardel's works, and Irish folk.
+
+## Other
+
+I've been in the Italian Navy as a communication (TLC) specialist, I hold a certification from the Telecommunication School in Chiavari.
