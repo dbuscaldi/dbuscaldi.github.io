@@ -28,3 +28,10 @@ My research lies at the crossroads of natural language processing, machine learn
 
 I received my PhD in Artificial Intelligence and Pattern Recognition from the Universidad Politécnica de Valencia in 2010, and my HDR from Université Sorbonne Paris Nord in 2025.
 
+<div class="contact-notice">
+  <strong>Internships and PhD supervision.</strong>
+  I receive many unsolicited requests and cannot answer them individually.
+  I only consider applications for positions I have advertised, listed on the
+  <a href="/news/">news</a> page, dedicated mailing lists, or on the LIPN and LIX job pages.
+</div>
+
