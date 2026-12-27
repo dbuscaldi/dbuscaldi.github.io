@@ -6,6 +6,12 @@ description: I use different email addresses for different purposes; please pick
 nav: true
 nav_order: 4
 ---
+<div class="contact-notice">
+  <strong>Internships and PhD supervision</strong>
+  I'm receiving many unsolicited requests and I cannot answer them individually.
+  I only consider applications for positions I have advertised, listed on the
+  <a href="/news/">news</a> page, dedicated mailing lists or on the LIPN and LIX dedicated pages.
+</div>
 <div class="contact-grid contact-grid-2">
   <div class="contact-card">
     <i class="fa-solid fa-flask contact-icon" aria-hidden="true"></i>
